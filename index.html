@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Distribution Optimizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🍎 Food Distribution Optimizer</h1>
+
+  <div id="controls">
+    <button id="addCenterBtn">Add Food Center</button>
+    <button id="addDemandBtn">Add Demand Point</button>
+
+    <select id="methodSelect">
+      <option value="brute">Brute Force</option>
+      <option value="divide">Divide & Conquer</option>
+    </select>
+
+    <button id="runBtn">Run</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <canvas id="mapCanvas"></canvas>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
